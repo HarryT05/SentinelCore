@@ -1,3 +1,3 @@
-module github.com/HarryJT2005/SentinelCore
+module github.com/harryt05/SentinelCore
 
 go 1.26.6
